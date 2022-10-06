@@ -13,7 +13,8 @@ Basic user flow would be as follows:
     - what type is it (porta potty, gas station etc)?
     - hours available;
     - location.
-[Capstone2-DB-diagram.pdf](https://github.com/StephaneXavier/Capstone-2/files/9726382/Capstone2-DB-diagram.pdf)
+
+A copy of the Database can be found here: Capstone2-DB-diagram.pdf](https://github.com/StephaneXavier/Capstone-2/files/9726382/Capstone2-DB-diagram.pdf)
 
 
 
