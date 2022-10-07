@@ -14,6 +14,7 @@ Basic user flow would be as follows:
     - hours available;
     - location.
 
-A copy of the Database can be found [here](https://github.com/StephaneXavier/Capstone-2/files/9726382/Capstone2-DB-diagram.pdf).
+
+A copy of the Database can be found [here](https://github.com/StephaneXavier/Capstone-2/files/9735272/Capstone2-DB-diagram.pdf).
 
 
