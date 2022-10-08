@@ -15,6 +15,7 @@ Basic user flow would be as follows:
     - location.
 
 
-A copy of the Database can be found [here](https://github.com/StephaneXavier/Capstone-2/files/9735272/Capstone2-DB-diagram.pdf).
+A copy of the Database can be found [here](https://github.com/StephaneXavier/Capstone-2/files/9740345/Capstone2-DB-diagram.pdf)
+
 
 
